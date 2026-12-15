@@ -13,7 +13,7 @@ source:
   sha256: a9d04c3af3cd05355fd2297c019fb75ef945686ac5cb5ab0268fa281d3fb8a51
 
 build:
-  number: 0
+  number: 1
   skip: not (win and match(python, ">=3.7"))
 
 requirements:
